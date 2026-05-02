@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: #121417;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.6s;
+}
+
+body.on {
+  background: #1c1f24;
+}
+
+.container {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+/* Lamp */
+.lamp {
+  cursor: pointer;
+}
+
+.lamp-head {
+  width: 120px;
+  height: 60px;
+  background: #ddd;
+  border-radius: 60px 60px 0 0;
+  box-shadow: 0 0 0 transparent;
+  transition: 0.5s;
+}
+
+body.on .lamp-head {
+  box-shadow: 0 0 40px #ffd36a;
+}
+
+.lamp-body {
+  width: 10px;
+  height: 120px;
+  background: #ccc;
+  margin: auto;
+}
+
+/* Login box */
+.login {
+  width: 260px;
+  padding: 25px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.5s;
+}
+
+body.on .login {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.login h2 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.login input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 6px;
+}
+
+.login button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #ffd36a, #ffb703);
+  font-weight: bold;
+  cursor: pointer;
+}
